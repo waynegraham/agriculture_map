@@ -1,0 +1,7 @@
+organization,country,url,description
+foo, South Africa,http://foo.org,A non-profit organization based in South Africa
+bar, Ugunda,http://bar.org,An educational institution in Uganda
+bar2, Ugunda,http://bar.org,Another educational institution in Uganda
+baz, Congo, http://baz.org,A healthcare NGO in Congo
+qux, Ivory Coast,http://qux.org,A research center in Ivory Coast
+quux, Lesotho ,http://quux.org,A community group in Lesotho
